@@ -1,7 +1,3 @@
-Voici la version traduite en portugais brésilien :
-
----
-
 Esta é uma página wiki dedicada à instalação da ferramenta « rcontroll » para as versões TROLL 3 e 4 no âmbito do workshop sobre modelagem da dinâmica florestal em Manaus, Brasil. Para aproveitar ao máximo este workshop prático, você precisará dos seguintes elementos:
 * R : uma linguagem de programação para computação estatística e gráficos
 * Rstudio : um ambiente de desenvolvimento integrado para R
