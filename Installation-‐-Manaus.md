@@ -43,6 +43,12 @@ library(rcontroll4)
 TROLL.version()
 ```
 La version devrait être `"TROLL version 4.0.1"`.
+
+> NB : Pour les ordinateurs institutionnels de type CIRAD, il est possible que le dossier par défaut des librairies R soit protégé contre la compilation de code C++. Dans ce cas, vous obtiendrez une erreur lors de l'installation, avec notamment le message suivant dans le journal : `'rcontroll4/configure' did not have execute permissions`. Vous pouvez contourner ce problème en utilisant une librairie R personnelle : créez d'abord un dossier à l'emplacement de votre choix (par exemple `Disque D`) puis installez `rcontroll4` directement dans ce chemin avec la commande suivante :
+> ```
+> devtools::install_github("sylvainschmitt/rcontroll", ref = "TROLLV4", lib = "/my_custom_R_libs")
+> ```
+
 # Conclusion
 :warning: Cette étape peut prendre un certain temps.
 Si tout s'est bien passé, félicitations :clap: !
